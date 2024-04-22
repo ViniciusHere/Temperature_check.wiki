@@ -1,0 +1,1 @@
+Nesse site você pode inserir uma localização no input e ele retornará com a temperatura, umidade e estado do céu (nublado ou limpo). Também há uma mudança de fundo de imagem de acordo com a temperatura, umidade e céu do local que foi pesquisado.
